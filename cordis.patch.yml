@@ -1,0 +1,3 @@
+- insert:
+    - id: project-doctor
+      name: '@local/dsh-project-doctor'
